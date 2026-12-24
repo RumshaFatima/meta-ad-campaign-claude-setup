@@ -8,9 +8,9 @@ The live example is the **Staffing Audit 2027** campaign for RepStack: a free on
 
 ## Watch the full walkthrough
 
-https://github.com/user-attachments/assets/67a252b0-b760-48a3-95d1-1a9ff800dc58
+https://github.com/user-attachments/assets/40202480-1890-44da-85eb-a2743039d594
 
-Six minutes: ads, landing page, sign-up form, lead scoring and follow-up. Lead details are blurred.
+Six minutes: ads, landing page, sign-up form, lead scoring and follow-up. Shown with a test contact. Real company names are covered.
 
 ## How it fits together
 
